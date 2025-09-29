@@ -51,7 +51,7 @@ int main (int argc, char *argv[]) {
 	//fork, then execvp to start the server
 	
 	pid_t pid = fork();
-	if(pid<0){/
+	if(pid<0){
 		perror("fork failed");
 		exit(1);
 	}
@@ -130,7 +130,7 @@ int main (int argc, char *argv[]) {
 
 
 
-    \
+    
 	
 	
 	if (filename != ""){
